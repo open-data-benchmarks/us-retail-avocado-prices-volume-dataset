@@ -1,0 +1,70 @@
+{
+  "repo": "us-retail-avocado-prices-volume-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "avocado.parquet",
+      "rows": 18249,
+      "bytes": 629835,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AveragePrice",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Total Volume",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "4046",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "4225",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "4770",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Total Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Small Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Large Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "XLarge Bags",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "region",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
